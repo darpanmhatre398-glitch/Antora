@@ -1,0 +1,12 @@
+image: node:lts
+
+pages:
+  stage: deploy
+  script:
+    - npx antora antora-playbook.yml --clean
+    - mv build/site public
+  artifacts:
+    paths:
+      - public
+  only:
+    - master

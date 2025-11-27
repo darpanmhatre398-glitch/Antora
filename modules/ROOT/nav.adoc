@@ -1,0 +1,5 @@
+// modules/ROOT/nav.adoc
+.Documentation
+* xref:index.adoc[]
+* xref:new-page.adoc[]
+* xref:test.adoc[]
