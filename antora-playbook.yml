@@ -1,10 +1,9 @@
 site:
   title: Docs Site
-  start_page: project-name:ROOT:index.adoc
+  start_page: project-name::index.adoc
 content:
   sources:
   - url: .
-    branches: HEAD
     tags: 'v*'
 ui:
   bundle:
