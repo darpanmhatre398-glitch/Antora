@@ -3,3 +3,4 @@
 * xref:index.adoc[]
 * xref:new-page.adoc[]
 * xref:test.adoc[]
+* xref:version-test.adoc[]

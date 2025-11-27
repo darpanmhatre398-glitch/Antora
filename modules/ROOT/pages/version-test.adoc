@@ -1,0 +1,24 @@
+= Version Test Page
+
+This is a test page to demonstrate version control in Antora.
+
+== Version 1.0 Content
+
+This content is part of version 1.0.
+
+* Feature A
+* Feature B
+* Feature C
+
+== Example Code
+
+[source,javascript]
+----
+function hello() {
+  console.log("Hello from version 1.0!");
+}
+----
+
+== Notes
+
+This page will be versioned using git tags.
