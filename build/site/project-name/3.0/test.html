@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>My Sample Procedure :: Docs Site</title>
+    <meta name="generator" content="Antora 3.1.14">
+    <link rel="stylesheet" href="../../_/css/site.css">
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="../..">Docs Site</a>
+      <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="Toggle main menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="#">Home</a>
+        <div class="navbar-item has-dropdown is-hoverable">
+          <a class="navbar-link" href="#">Products</a>
+          <div class="navbar-dropdown">
+            <a class="navbar-item" href="#">Product A</a>
+            <a class="navbar-item" href="#">Product B</a>
+            <a class="navbar-item" href="#">Product C</a>
+          </div>
+        </div>
+        <div class="navbar-item has-dropdown is-hoverable">
+          <a class="navbar-link" href="#">Services</a>
+          <div class="navbar-dropdown">
+            <a class="navbar-item" href="#">Service A</a>
+            <a class="navbar-item" href="#">Service B</a>
+            <a class="navbar-item" href="#">Service C</a>
+          </div>
+        </div>
+        <div class="navbar-item">
+          <span class="control">
+            <a class="button is-primary" href="#">Download</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="project-name" data-version="3.0">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="index.html">Project Name</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Documentation</span>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="index.html">Welcome!</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="new-page.html">New Page</a>
+  </li>
+  <li class="nav-item is-current-page" data-depth="1">
+    <a class="nav-link" href="test.html">My Sample Procedure</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="version-test.html">Version Test Page</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Project Name</span>
+    <span class="version">3.0</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="index.html">Project Name</a></div>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="index.html">3.0</a>
+        </li>
+        <li class="version">
+          <a href="../2.0/index.html">2.0</a>
+        </li>
+        <li class="version">
+          <a href="../1.0/index.html">1.0</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="index.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="index.html">Project Name</a></li>
+    <li>Documentation</li>
+    <li><a href="test.html">My Sample Procedure</a></li>
+  </ul>
+</nav>
+<div class="page-versions">
+  <button class="version-menu-toggle" title="Show other versions of page">3.0</button>
+  <div class="version-menu">
+    <a class="version is-current" href="test.html">3.0</a>
+    <a class="version" href="../2.0/test.html">2.0</a>
+    <a class="version" href="../1.0/test.html">1.0</a>
+  </div>
+</div>
+</div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="2">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">My Sample Procedure</h1>
+<div class="sect1">
+<h2 id="prelim_reqs"><a class="anchor" href="#prelim_reqs"></a>Preliminary Requirements</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>This section outlines all preliminary requirements necessary before starting the main procedure.</p>
+</div>
+<div class="sect2">
+<h3 id="req_conds"><a class="anchor" href="#req_conds"></a>Required Conditions</h3>
+<div class="ulist">
+<ul>
+<li>
+<p>[id=rc_pm_01, pmref="PMC-DEMO-00000-00000-00-en-US-001-00"] Ensure the General Safety Publication has been reviewed.</p>
+</li>
+<li>
+<p>[id=rc_dm_01, dmref="DMC-S1k-A-00-0-0-00-00-A-040-A-A"] Verify that the system power is OFF. (See <a href="#step_power_check_target">[step_power_check_target]</a>)</p>
+</li>
+<li>
+<p>[id=rc_noref_01] The work area must be clear of all obstructions.</p>
+</li>
+<li>
+<p>[id=rc_power_switch] Main power switch is in the OFF position. Refer to <a href="#power_off_ref_target">[power_off_ref_target]</a> for verification.</p>
+</li>
+<li>
+<p>[id=rc_workspace_clear] Workspace is confirmed to be clear.</p>
+</li>
+<li>
+<p>[id=rc_pm_01] pmcref: PMC-DEMO-00000-00000-00-en-US-001-00 Ensure the General Safety Publication has been reviewed.</p>
+</li>
+<li>
+<p>[id=rc_dm_01] dmcref: DMC-S1k-A-00-0-0-00-00-A-040-A-A     Verify that the system power is OFF. <a href="#step_power_check_target">[step_power_check_target]</a></p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="req_persons"><a class="anchor" href="#req_persons"></a>Required Personnel</h3>
+<table class="tableblock frame-all grid-all stretch">
+<caption class="title">Table 1. Personnel Allocation</caption>
+<colgroup>
+<col style="width: 16.6666%;">
+<col style="width: 16.6666%;">
+<col style="width: 16.6666%;">
+<col style="width: 16.6666%;">
+<col style="width: 16.6666%;">
+<col style="width: 16.667%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Trade (Description)</th>
+<th class="tableblock halign-left valign-top">Category Code</th>
+<th class="tableblock halign-left valign-top">Skill Level Code</th>
+<th class="tableblock halign-left valign-top">Number (man)</th>
+<th class="tableblock halign-left valign-top">Est. Time</th>
+<th class="tableblock halign-left valign-top">Time Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">System Technician</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">IT</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">sk02</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">500</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">s</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Maintenance Engineer</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">MAINT</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">sk01</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1800</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">s</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Calibration Specialist</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">IT</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">sk02</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2300</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">h</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sect2">
+<h3 id="req_tech_info"><a class="anchor" href="#req_tech_info"></a>Required Technical Information</h3>
+<div class="ulist">
+<ul>
+<li>
+<p>[id=rti_01, category=ti01, dmc="DMC-S1k-A-00-0-0-00-00-A-040-A-A  "] System Overview Manual.</p>
+</li>
+<li>
+<p>[id=rti_02, dmc="DMC-S1k-A-00-0-0-00-00-A-040-A-A  "] Component Specification Sheet.</p>
+</li>
+<li>
+<p>[id=rti_03] DMC-S1k-A-00-0-0-00-00-A-040-A-A   (General Safety Procedures).</p>
+</li>
+<li>
+<p>[category=ti01, dmc=DMC-S1k-A-00-0-0-00-00-A-040-A-A]</p>
+</li>
+<li>
+<p>[dmc=DMC-S1k-A-00-0-0-00-00-A-040-A-A]</p>
+</li>
+<li>
+<p>DMC-S1k-A-00-0-0-00-00-A-040-A-A</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="req_equip"><a class="anchor" href="#req_equip"></a>Support Equipment</h3>
+<table class="tableblock frame-all grid-all stretch">
+<caption class="title">Table 2. Support Equipment List</caption>
+<colgroup>
+<col style="width: 11.1111%;">
+<col style="width: 11.1111%;">
+<col style="width: 11.1111%;">
+<col style="width: 11.1111%;">
+<col style="width: 22.2222%;">
+<col style="width: 11.1111%;">
+<col style="width: 22.2223%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Fig No</th>
+<th class="tableblock halign-left valign-top">Item</th>
+<th class="tableblock halign-left valign-top">PN</th>
+<th class="tableblock halign-left valign-top">Qty</th>
+<th class="tableblock halign-left valign-top">Name</th>
+<th class="tableblock halign-left valign-top">Mfr Code</th>
+<th class="tableblock halign-left valign-top">Remarks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">01</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">001</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">TW-100</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Torque Wrench</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">ACME</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">For initial tightening of bolts</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">01</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">002</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">TS-500</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Test Set</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">INHOUSE</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">For calibration readings</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">02</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">001</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">CJ-00B</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Calibration Jig</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">INHOUSE</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Required for setup</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sect2">
+<h3 id="req_consum"><a class="anchor" href="#req_consum"></a>Consumables Required</h3>
+<table class="tableblock frame-all grid-all stretch">
+<caption class="title">Table 3. Consumables List</caption>
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 12.5%;">
+<col style="width: 12.5%;">
+<col style="width: 12.5%;">
+<col style="width: 12.5%;">
+<col style="width: 25%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Name</th>
+<th class="tableblock halign-left valign-top">Mfr. Code</th>
+<th class="tableblock halign-left valign-top">Part No.</th>
+<th class="tableblock halign-left valign-top">Qty</th>
+<th class="tableblock halign-left valign-top">UOM</th>
+<th class="tableblock halign-left valign-top">Remarks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Cleaning Solvent</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">CHEMCO</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">SOLV-007</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">L</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">For cleaning components prior to calibration</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Lint-free Wipes</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">WIPEX</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">LW-100</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">20</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">EA</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">For wiping surfaces and test points</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sect2">
+<h3 id="req_spares"><a class="anchor" href="#req_spares"></a>Spares</h3>
+<table class="tableblock frame-all grid-all stretch">
+<caption class="title">Table 4. Spare Parts List</caption>
+<colgroup>
+<col style="width: 11.1111%;">
+<col style="width: 11.1111%;">
+<col style="width: 11.1111%;">
+<col style="width: 11.1111%;">
+<col style="width: 22.2222%;">
+<col style="width: 11.1111%;">
+<col style="width: 22.2223%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Fig No</th>
+<th class="tableblock halign-left valign-top">Item</th>
+<th class="tableblock halign-left valign-top">PN</th>
+<th class="tableblock halign-left valign-top">Qty</th>
+<th class="tableblock halign-left valign-top">Name</th>
+<th class="tableblock halign-left valign-top">Mfr Code</th>
+<th class="tableblock halign-left valign-top">Remarks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">01</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">001</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">GSK-005</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Gasket Set</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">SEALIT</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">For sealing unit access panel</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">02</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">001</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">SCR-M4</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">4</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mounting Screw</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">FASTEN</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">For securing calibration module</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>This is a general remark concerning spare parts availability.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="req_safety"><a class="anchor" href="#req_safety"></a>Safety Conditions</h3>
+<div class="admonitionblock warning">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-warning" title="Warning"></i>
+</td>
+<td class="content">
+Risk of electric shock. Ensure equipment is fully de-energized and locked out before proceeding.
+</td>
+</tr>
+</table>
+</div>
+<div class="admonitionblock caution">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-caution" title="Caution"></i>
+</td>
+<td class="content">
+Components are sensitive to Electrostatic Discharge (ESD). Use grounded wrist strap and ESD-safe mat.
+</td>
+</tr>
+</table>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+Refer to Safety Manual SM-001 for general laboratory safety procedures.
+</td>
+</tr>
+</table>
+</div>
+<hr>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="main_proc_steps"><a class="anchor" href="#main_proc_steps"></a>Main Procedure Steps</h2>
+<div class="sectionbody">
+<div id="step_001" class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Parent Step One: Initial Checks</p>
+<div class="olist loweralpha">
+<ol class="loweralpha" type="a">
+<li>
+<p><a id="substep_001_001"></a>
+Sub-step 1.1: Check widget A.
+Refer to <a href="#figure_widget_a">[figure_widget_a]</a>.</p>
+</li>
+<li>
+<p><a id="substep_001_002"></a>
+Sub-step 1.2: Verify power supply.</p>
+<div class="admonitionblock important">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-important" title="Important"></i>
+</td>
+<td class="content">
+Ensure the main breaker is OFF before proceeding.
+</td>
+</tr>
+</table>
+</div>
+</li>
+</ol>
+</div>
+</li>
+</ol>
+</div>
+<div id="step_002" class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Parent Step Two: Perform Action
+A paragraph directly under Parent Step Two.</p>
+<div class="olist loweralpha">
+<ol class="loweralpha" type="a">
+<li>
+<p><a id="substep_002_001"></a>
+Sub-step 2.1: Connect cable X to port Y.</p>
+</li>
+<li>
+<p><a id="substep_002_002"></a>
+Sub-step 2.2: Activate the system.</p>
+<div class="olist lowerroman">
+<ol class="lowerroman" type="i">
+<li>
+<p><a id="sub_substep_002_002_001"></a>
+Sub-sub-step 2.2.1: Press the green button.</p>
+</li>
+<li>
+<p><a id="sub_substep_002_002_002"></a>
+Sub-sub-step 2.2.2: Observe indicator light Z.</p>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+Light Z should turn solid green. If it blinks, refer to Troubleshooting DM.
+</td>
+</tr>
+</table>
+</div>
+</li>
+</ol>
+</div>
+</li>
+</ol>
+</div>
+</li>
+</ol>
+</div>
+<div id="step_003" class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Verify Calibration and System State</p>
+<div class="olist loweralpha">
+<ol class="loweralpha" type="a">
+<li>
+<p>Using the built-in diagnostics menu on the unit&#8217;s control panel, verify that all calibration readings are within the specified tolerances.</p>
+</li>
+<li>
+<p>Confirm that the system status indicator is GREEN.</p>
+</li>
+<li>
+<p>The system should now be considered calibrated and ready for operational use.</p>
+</li>
+</ol>
+</div>
+</li>
+</ol>
+</div>
+<div id="logbook_entry_target" class="olist arabic">
+<ol class="arabic">
+<li>
+<p>This is loogbook</p>
+<div class="olist loweralpha">
+<ol class="loweralpha" type="a">
+<li>
+<p>Target for logbook entry procedure.</p>
+</li>
+</ol>
+</div>
+</li>
+</ol>
+</div>
+<div id="step_power_check_target" class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Apple</p>
+<div class="olist loweralpha">
+<ol class="loweralpha" type="a">
+<li>
+<p>Target for system power OFF check.</p>
+</li>
+</ol>
+</div>
+</li>
+</ol>
+</div>
+<div id="power_off_ref_target" class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Apple</p>
+<div class="olist loweralpha">
+<ol class="loweralpha" type="a">
+<li>
+<p>Target for power off reference.</p>
+</li>
+</ol>
+</div>
+</li>
+</ol>
+</div>
+<hr>
+</div>
+</div>
+<div class="sect1">
+<h2 id="closeout_reqs"><a class="anchor" href="#closeout_reqs"></a>Closeout Requirements</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>This section details the steps to be performed after the main procedure is completed.</p>
+</div>
+<div class="sect2">
+<h3 id="closeout_conds_after"><a class="anchor" href="#closeout_conds_after"></a>Required Conditions After Job Completion</h3>
+<div class="ulist">
+<div class="title">Final System State Checklist</div>
+<ul>
+<li>
+<p>[id=cc_panel_close] Close and securely fasten the main access panel.</p>
+</li>
+<li>
+<p>[id=cc_tools_clear] Remove all tools, test equipment, and unused consumables from the immediate work area.</p>
+</li>
+<li>
+<p>[id=cc_logbook_update] Update the equipment maintenance logbook with the calibration date, operator ID, and results. Refer to <a href="#logbook_entry_target">[logbook_entry_target]</a>.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  <p>This page was built using the Antora default UI.</p>
+  <p>The source code for this UI is licensed under the terms of the MPL-2.0 license.</p>
+</footer>
+<script id="site-script" src="../../_/js/site.js" data-ui-root-path="../../_"></script>
+<script async src="../../_/js/vendor/highlight.js"></script>
+  </body>
+</html>
