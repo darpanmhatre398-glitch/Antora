@@ -2,23 +2,25 @@
 
 This is a test page to demonstrate version control in Antora.
 
-== Version 1.0 Content
+== Version 2.0 Content (LATEST)
 
-This content is part of version 1.0.
+*This is the LATEST version with new features!*
 
-* Feature A
-* Feature B
-* Feature C
+* Feature A (improved)
+* Feature B (improved)
+* Feature C (improved)
+* *NEW: Feature D*
+* *NEW: Feature E*
 
 == Example Code
 
 [source,javascript]
 ----
 function hello() {
-  console.log("Hello from version 1.0!");
+  console.log("Hello from version 2.0 - Now with more features!");
 }
 ----
 
 == Notes
 
-This page will be versioned using git tags.
+This is version 2.0 with additional features and improvements.
