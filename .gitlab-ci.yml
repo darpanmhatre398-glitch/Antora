@@ -3,6 +3,7 @@ image: node:lts
 pages:
   stage: deploy
   script:
+    - git fetch --tags
     - npx antora antora-playbook.yml --clean
     - mv build/site public
   artifacts:
