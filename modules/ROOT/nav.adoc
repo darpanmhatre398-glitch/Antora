@@ -5,4 +5,5 @@
 * xref:test.adoc[]
 * xref:version-test.adoc[]
 * xref:test2.adoc[]
+* xref:test3.adoc[]
 

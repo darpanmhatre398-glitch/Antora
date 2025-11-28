@@ -1,0 +1,23 @@
+= Test3
+
+Welcome to your new page!
+
+== Getting Started
+
+This is your new AsciiDoc page. Start writing your documentation here.
+
+== Examples
+
+You can use:
+
+* Lists
+* *Bold text*
+* _Italic text_
+* `Code snippets`
+
+[source,javascript]
+----
+function example() {
+  console.log("Hello world!");
+}
+----

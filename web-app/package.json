@@ -1,0 +1,14 @@
+{
+  "name": "antora-web-editor",
+  "version": "1.0.0",
+  "description": "Web interface for editing Antora documentation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "fs-extra": "^11.2.0",
+    "simple-git": "^3.25.0"
+  }
+}
