@@ -1,0 +1,13 @@
+// modules/ROOT/nav.adoc
+.Documentation
+
+.Test1 Files
+* xref:test1/index.adoc[]
+* xref:test1/new-page.adoc[]
+* xref:test1/new.adoc[]
+* xref:test1/test.adoc[]
+* xref:test1/test2.adoc[]
+* xref:test1/test3.adoc[]
+* xref:test1/test4.adoc[]
+* xref:test1/test5.adoc[]
+* xref:test1/version-test.adoc[]

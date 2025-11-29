@@ -1,0 +1,43 @@
+# Node modules
+node_modules/
+web-app/node_modules/
+
+# Build output
+build/
+
+# Uploaded workspaces (temporary user uploads)
+uploaded-*/
+
+# Upload temporary files
+web-app/uploads/
+
+# Generated playbook files for uploaded workspaces
+antora-playbook-*.yml
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.backup
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Empty workspace directory
+empty-workspace/

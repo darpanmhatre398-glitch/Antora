@@ -1,0 +1,11 @@
+site:
+  title: Test Documentation Site
+  start_page: ROOT::index.adoc
+content:
+  sources:
+  - url: .
+    start_path: ./test-workspace
+ui:
+  bundle:
+    url: ./ui-bundle.zip
+    snapshot: true

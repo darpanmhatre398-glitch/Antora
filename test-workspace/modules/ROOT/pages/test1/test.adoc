@@ -1,0 +1,185 @@
+= My Sample Procedure
+// --- Document Header Attributes ---
+// Replace DMCs with actual, valid 11-part DMCs
+:dmc: DMC-S1k-A-00-0-0-00-00-A-040-A-A
+:dm-type: procedure
+:tech-name: Sample System Widget Task
+:dm-title: Performing the Widget Calibration Procedure
+:revdate: 2025-09-02
+:issue-number: 001
+:in-work: 00
+:lang: en
+:country-code: US
+:security-classification: 01
+:responsible-partner-company: Example Corporation
+:enterprise-code-rpc: EXCORP // Changed attribute name to match converter
+:originator-enterprise: Example Corporation
+:enterprise-code-originator: EXCORP // Changed attribute name
+:applicability: All applicable units and serial numbers.
+:brex-dmc: DMC-GSV-H-041-1-0-0301-00-A-022-A-D
+:reason-for-update: Initial draft for demonstration purposes.
+:s1000d-schema-base-path: http://www.s1000d.org/S1000D_5.0/xml_schema_flat/
+// :imagesdir: ./images // Optional: if your images are in a subdir
+
+// --- Preliminary Requirements ---
+[[prelim_reqs]]
+== Preliminary Requirements
+
+This section outlines all preliminary requirements necessary before starting the main procedure.
+
+[[req_conds]]
+=== Required Conditions
+// Using explicit attributes for pmref and dmref is more robust
+* [id=rc_pm_01, pmref="PMC-DEMO-00000-00000-00-en-US-001-00"] Ensure the General Safety Publication has been reviewed.
+* [id=rc_dm_01, dmref="DMC-S1k-A-00-0-0-00-00-A-040-A-A"] Verify that the system power is OFF. (See <<step_power_check_target>>)
+* [id=rc_noref_01] The work area must be clear of all obstructions.
+* [id=rc_power_switch] Main power switch is in the OFF position. Refer to <<power_off_ref_target>> for verification.
+* [id=rc_workspace_clear] Workspace is confirmed to be clear.
+* [id=rc_pm_01] pmcref: PMC-DEMO-00000-00000-00-en-US-001-00 Ensure the General Safety Publication has been reviewed.
+* [id=rc_dm_01] dmcref: DMC-S1k-A-00-0-0-00-00-A-040-A-A     Verify that the system power is OFF. <<step_power_check_target>>
+
+
+
+[[req_persons]]
+=== Required Personnel
+// Table columns reordered to match converter's expectation for reqPersons
+.Personnel Allocation
+|===
+| Trade (Description) | Category Code | Skill Level Code | Number (man) | Est. Time | Time Unit
+
+| System Technician     | IT            | sk02             | 2            | 500       | s
+| Maintenance Engineer  | MAINT         | sk01             | 1            | 1800      | s
+| Calibration Specialist| IT            | sk02             | 1            | 2300      | h
+|===
+
+[[req_tech_info]]
+=== Required Technical Information
+// Ensure DMCs are valid 11-part
+* [id=rti_01, category=ti01, dmc="DMC-S1k-A-00-0-0-00-00-A-040-A-A  "] System Overview Manual.
+* [id=rti_02, dmc="DMC-S1k-A-00-0-0-00-00-A-040-A-A  "] Component Specification Sheet.
+* [id=rti_03] DMC-S1k-A-00-0-0-00-00-A-040-A-A   (General Safety Procedures).
+* [category=ti01, dmc=DMC-S1k-A-00-0-0-00-00-A-040-A-A]
+* [dmc=DMC-S1k-A-00-0-0-00-00-A-040-A-A] 
+* DMC-S1k-A-00-0-0-00-00-A-040-A-A    
+
+[[req_equip]]
+=== Support Equipment
+.Support Equipment List
+[%header,cols="1,1,1,1,2,1,2"]
+|===
+| Fig No | Item | PN     | Qty | Name               | Mfr Code | Remarks
+| 01     | 001  | TW-100 | 1   | Torque Wrench      | ACME     | For initial tightening of bolts
+| 01     | 002  | TS-500 | 1   | Test Set           | INHOUSE  | For calibration readings
+| 02     | 001  | CJ-00B | 1   | Calibration Jig    | INHOUSE  | Required for setup
+|===
+
+[[req_consum]]
+=== Consumables Required
+.Consumables List
+[%header,cols="2,1,1,1,1,2"]
+|===
+| Name             | Mfr. Code | Part No. | Qty | UOM | Remarks
+| Cleaning Solvent | CHEMCO    | SOLV-007 | 1   | L   | For cleaning components prior to calibration
+| Lint-free Wipes  | WIPEX     | LW-100   | 20  | EA  | For wiping surfaces and test points
+|===
+
+[[req_spares]]
+=== Spares
+.Spare Parts List
+[%header,cols="1,1,1,1,2,1,2"]
+|===
+| Fig No | Item | PN      | Qty | Name            | Mfr Code | Remarks
+| 01    | 001  | GSK-005 | 2   | Gasket Set      | SEALIT   | For sealing unit access panel
+| 02    | 001  | SCR-M4  | 4   | Mounting Screw  | FASTEN   | For securing calibration module
+|===
+
+This is a general remark concerning spare parts availability.
+
+[[req_safety]]
+=== Safety Conditions
+// Admonitions should have their content directly following them.
+
+[WARNING] 
+
+Risk of electric shock. Ensure equipment is fully de-energized and locked out before proceeding.
+
+
+[CAUTION] 
+
+Components are sensitive to Electrostatic Discharge (ESD). Use grounded wrist strap and ESD-safe mat.
+
+
+[NOTE]
+
+Refer to Safety Manual SM-001 for general laboratory safety procedures.
+
+---
+
+[[main_proc_steps]]
+== Main Procedure Steps
+
+
+[[step_001]]
+. Parent Step One: Initial Checks
+.. [[substep_001_001]]
+   Sub-step 1.1: Check widget A.
+   Refer to <<figure_widget_a>>.
+.. [[substep_001_002]]
+   Sub-step 1.2: Verify power supply.
++
+[IMPORTANT]
+Ensure the main breaker is OFF before proceeding.
+
+
+[[step_002]]
+. Parent Step Two: Perform Action
+  A paragraph directly under Parent Step Two.
+.. [[substep_002_001]]
+   Sub-step 2.1: Connect cable X to port Y.
+
+.. [[substep_002_002]]
+   Sub-step 2.2: Activate the system.
+... [[sub_substep_002_002_001]]
+    Sub-sub-step 2.2.1: Press the green button.
+... [[sub_substep_002_002_002]]
+    Sub-sub-step 2.2.2: Observe indicator light Z.
++
+[NOTE]
+
+Light Z should turn solid green. If it blinks, refer to Troubleshooting DM.
+
+
+
+[[step_003]]
+. Verify Calibration and System State
+.. Using the built-in diagnostics menu on the unit's control panel, verify that all calibration readings are within the specified tolerances.
+.. Confirm that the system status indicator is GREEN.
+.. The system should now be considered calibrated and ready for operational use.
+
+[[logbook_entry_target]]
+. This is loogbook
+.. Target for logbook entry procedure.
+
+[[step_power_check_target]] 
+. Apple
+.. Target for system power OFF check.
+
+
+[[power_off_ref_target]] 
+. Apple
+.. Target for power off reference.
+
+
+---
+
+[[closeout_reqs]]
+== Closeout Requirements
+
+This section details the steps to be performed after the main procedure is completed.
+
+[[closeout_conds_after]]
+=== Required Conditions After Job Completion
+.Final System State Checklist
+* [id=cc_panel_close] Close and securely fasten the main access panel.
+* [id=cc_tools_clear] Remove all tools, test equipment, and unused consumables from the immediate work area.
+* [id=cc_logbook_update] Update the equipment maintenance logbook with the calibration date, operator ID, and results. Refer to <<logbook_entry_target>>.

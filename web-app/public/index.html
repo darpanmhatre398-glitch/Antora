@@ -49,6 +49,11 @@
                 <input type="text" id="new-filename" placeholder="new-page.adoc">
                 <button class="btn" onclick="createNewFile()">New File</button>
             </div>
+            <div class="input-group">
+                <input type="file" id="folder-upload" webkitdirectory multiple style="display: none;">
+                <button class="btn" onclick="document.getElementById('folder-upload').click()">📁 Upload Folder</button>
+                <button class="btn" onclick="loadFiles()">🔄 Refresh</button>
+            </div>
             <button class="btn" onclick="saveFile()">Save File</button>
             <button class="btn" onclick="buildPreview()">Build & Preview</button>
             <div class="input-group">
@@ -83,6 +88,10 @@
 
     <script>
         let currentFile = null;
+        let currentWorkspace = {
+            projectName: 'project-name',
+            version: 'test'
+        };
         
         async function loadFiles() {
             try {
@@ -267,10 +276,12 @@ function example() {
                 const result = await response.json();
                 
                 if (result.success) {
+                    const previewPath = result.previewPath || `/build/site/${currentWorkspace.projectName}/${currentWorkspace.version}/index.html`;
                     document.getElementById('preview').innerHTML = `
                         <h3>✅ Build Successful!</h3>
-                        <p>Your site has been built. <a href="/build/site/index.html" target="_blank">Open in new tab</a></p>
-                        <iframe src="/build/site/index.html" style="width: 100%; height: 400px; border: 1px solid #ddd; border-radius: 4px; margin: 1rem 0;"></iframe>
+                        <p>Workspace: ${currentWorkspace.projectName}</p>
+                        <p>Your site has been built. <a href="${previewPath}" target="_blank">Open in new tab</a></p>
+                        <iframe src="${previewPath}" style="width: 100%; height: 400px; border: 1px solid #ddd; border-radius: 4px; margin: 1rem 0;"></iframe>
                         <details>
                             <summary>Build Output</summary>
                             <pre style="background: #f8f9fa; padding: 1rem; border-radius: 4px; margin-top: 1rem;">${result.output}</pre>
@@ -339,6 +350,35 @@ function example() {
             };
         }
         
+        // Upload folder handler
+        document.getElementById('folder-upload').addEventListener('change', function(e) {
+            const files = e.target.files;
+            if (!files.length) return;
+            const formData = new FormData();
+            for (let i = 0; i < files.length; i++) {
+                formData.append('files', files[i]);
+                formData.append(`webkitRelativePath_${files[i].name}`, files[i].webkitRelativePath || files[i].name);
+            }
+            showStatus(`Uploading ${files.length} files...`, 'success');
+            fetch('/api/upload-folder', { method: 'POST', body: formData })
+                .then(r => r.json())
+                .then(result => {
+                    if (result.success) {
+                        // Update current workspace info
+                        if (result.projectName) {
+                            currentWorkspace.projectName = result.projectName;
+                            currentWorkspace.version = 'test';
+                        }
+                        showStatus(result.message || 'Upload successful!', 'success');
+                        loadFiles();
+                    } else {
+                        showStatus('Upload failed: ' + result.error, 'error');
+                    }
+                })
+                .catch(err => showStatus('Upload failed: ' + err.message, 'error'));
+            e.target.value = '';
+        });
+
         // Load files on page load
         loadFiles();
         connectToUpdates();

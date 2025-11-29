@@ -1,0 +1,5 @@
+name: project-name
+version: 'test'
+title: Test Project
+nav:
+- modules/ROOT/nav.adoc
